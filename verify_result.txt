@@ -1,0 +1,28 @@
+﻿===== CH40S STANDARD USER VERIFICATION =====
+Date: 2026-07-03 14:25:08
+User: CH40S\7357
+
+--- [1] TOKEN INTEGRITY LEVEL ---
+IsAdministrator: False
+Integrity level: 
+WARN -- not medium integrity. Results may not reflect a true standard-user context.
+
+--- [2] NAMED PIPE CONNECTIVITY ---
+Target: \\.\pipe\cowork-vm-service
+Result: 
+
+--- [3] PROCESS_ALL_ACCESS ON claude.exe ---
+  PID 6632: 
+  PID 6584: 
+  PID 6288: 
+  PID 15128: 
+
+Summary: 0 GRANTED / 4 DENIED of 4 processes
+
+--- [4] AUTHENTICODE THUMBPRINT ---
+  Path:       C:\Users\CH40S\AppData\Local\AnthropicClaude\app-1.18286.0\claude.exe
+  Status:     
+  Thumbprint: 
+  NO MATCH -- thumbprint changed
+
+===== END VERIFICATION =====
